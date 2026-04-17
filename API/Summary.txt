@@ -1,0 +1,11 @@
+Initial project creation
+=====================================
+created API
+created controller
+created connection
+created migration
+reterived Data.
+pushed changes to git
+========================================================
+extending the API
+========================================================
